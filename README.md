@@ -229,7 +229,7 @@ npm run dev
 
 ## 👨‍💻 Autor
 
-Proyecto académico desarrollado para la **Universidad Técnica Estatal de Quevedo (UTEQ)** — Campus Quevedo.
+Proyecto académico desarrollado por Jehiel Rodriguez para la **Universidad Técnica Estatal de Quevedo (UTEQ)** — Campus Central.
 
 ## 📄 Licencia
 
